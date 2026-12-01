@@ -25,32 +25,23 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 02 - xiaohe",
-      "server": "ir.wbzo.ir",
-      "server_port": 2030,
-      "uuid": "b7e3e8af-d1ca-45da-a95f-8b9ad77398b1",
-      "security": "auto"
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇱 以色列 (Israel) 03 - xiaohe",
-      "server": "170.168.12.18",
-      "server_port": 8443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇮🇱 以色列 (Israel) 02 - xiaohe",
+      "server": "77.90.25.145",
+      "server_port": 8449,
+      "uuid": "bc674dd1-a012-4e15-b0aa-08dc09999837",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "arma2ra.ru",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg",
-          "short_id": "583da7ff2ec7efa9"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "Arma2ra"
       }
     },
     {
@@ -59,8 +50,7 @@
       "outbounds": [
         "auto",
         "🇮🇱 以色列 (Israel) 01 - xiaohe",
-        "🇮🇱 以色列 (Israel) 02 - xiaohe",
-        "🇮🇱 以色列 (Israel) 03 - xiaohe"
+        "🇮🇱 以色列 (Israel) 02 - xiaohe"
       ]
     },
     {
@@ -68,8 +58,7 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇱 以色列 (Israel) 01 - xiaohe",
-        "🇮🇱 以色列 (Israel) 02 - xiaohe",
-        "🇮🇱 以色列 (Israel) 03 - xiaohe"
+        "🇮🇱 以色列 (Israel) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
