@@ -6,25 +6,22 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "82.24.145.129",
+      "server": "45.8.146.172",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ffde8dg.es21.yarrowly.pics",
+        "server_name": "www.logitech.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
-          "short_id": "88c86fe6c5ac2b31"
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "f281e9617e16"
       }
     },
     {
